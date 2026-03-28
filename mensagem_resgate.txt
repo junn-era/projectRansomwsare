@@ -1,0 +1,6 @@
+
+    Seus arquivos foram criptografados!
+    Para recuperar seus arquivos, envie 1 Bitcoin para o endereço abaixo:
+    [ENDEREÇO DE BITCOIN]
+    Após o pagamento, entre em contato conosco para obter a chave de descriptografia.
+    
